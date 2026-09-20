@@ -1,3 +1,6 @@
 [submodule "test-us"]
 	path = test-us
 	url = git@github.com:skysize-ps/test-us.git
+[submodule "test1234"]
+	path = test1234
+	url = git@github.com:bakboka/test1234.git
